@@ -1,0 +1,75 @@
+<<<<<<< HEAD
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.log
+=======
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+# Specific paths for .env files (excluding root .env)
+phase/**/.env
+phase/**/.ENV
+env.bak/
+venv.bak/
+
+# Build outputs
+dist/
+build/
+coverage/
+*.min.js
+*.min.css
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore large directories that shouldn't be committed
+**/node_modules/**
+**/dist/**
+**/build/**
+**/__pycache__/**
+*.log
+.DS_Store
+>>>>>>> be245d989de7643f4826b368819c51f1b3f59289
