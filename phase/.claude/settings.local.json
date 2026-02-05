@@ -33,7 +33,8 @@
       "Bash(ls:*)",
       "Bash(npm run build:*)",
       "Skill(sp.phr)",
-      "Bash(uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload)"
+      "Bash(uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload)",
+      "Bash(python -c:*)"
     ]
   }
 }
